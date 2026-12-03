@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MISSROSE shares thoughtful shopping guides, product research, and practical ideas for beauty, fashion, home, and everyday living.">
+  <meta name="theme-color" content="#6b3450">
+  <title>MISSROSE | Find Your Favorites</title>
+  <style>
+    :root{--plum:#6b3450;--rose:#b85d7b;--pink:#f8e9ef;--ink:#29232a;--muted:#716871;--cream:#fffafc;--line:#eedde5;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,250,252,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-family:Georgia,serif;font-size:27px;font-weight:bold;letter-spacing:2px;color:var(--plum);text-decoration:none}
+    .logo span{color:var(--rose)} nav{display:flex;gap:19px;flex-wrap:wrap} nav a{text-decoration:none;font-size:13px;font-weight:700;color:#574b54} nav a:hover{color:var(--rose)}
+    .hero{padding:76px 0 68px;background:radial-gradient(circle at 85% 20%,#f4d9e4 0,transparent 32%),linear-gradient(120deg,#f8e9ef,#fff8fb 65%,#f4e4eb)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+    .eyebrow{text-transform:uppercase;letter-spacing:3px;color:var(--rose);font-size:12px;font-weight:800}
+    h1{font: bold clamp(42px,6vw,68px)/1.08 Georgia,serif;color:var(--plum);margin:14px 0}
+    .hero p{font-size:18px;color:#65545f;max-width:590px}
+    .btn{display:inline-block;background:var(--plum);color:white;text-decoration:none;padding:13px 22px;border-radius:30px;font-weight:bold;margin-top:12px}
+    .btn:hover{background:#4e263a}.hero-art{min-height:300px;border-radius:48% 48% 20px 20px;background:linear-gradient(145deg,#d89aaf,#f4dce5 55%,#b85d7b);display:grid;place-items:center;box-shadow:0 18px 45px #6b345022}
+    .rose-mark{font:110px Georgia,serif;color:#fff9; text-shadow:0 5px 20px #6b345044}
+    section{padding:62px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 32px}.section-head h2{font: bold 36px Georgia,serif;color:var(--plum);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #4d20300a}
+    .card .symbol{font-size:32px}.card h3{font: bold 21px Georgia,serif;color:var(--plum);margin:10px 0 5px}.card p{font-size:14px;color:var(--muted);margin:0}
+    .soft{background:#f8edf2}.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.guide{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px}.guide small{color:var(--rose);font-weight:bold;text-transform:uppercase;letter-spacing:1px}.guide h3{font: bold 22px Georgia,serif;color:var(--plum);line-height:1.25}.guide p{color:var(--muted);font-size:14px}.guide a{font-weight:bold;color:var(--rose);text-decoration:none}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.about-box{background:var(--pink);border-radius:20px;padding:35px;text-align:center;color:var(--plum);font:34px Georgia,serif}.about h2{font: bold 34px Georgia,serif;color:var(--plum);margin:0 0 12px}.about p{color:var(--muted)}
+    .disclosure{background:#fff;border:1px solid var(--line);border-left:4px solid var(--rose);padding:18px 20px;border-radius:10px;font-size:14px;color:#594d55}
+    footer{background:#392332;color:#f9edf2;padding:38px 0 25px}footer .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer a{color:#f7d9e5;text-decoration:none;margin-right:14px;font-size:13px}footer p{font-size:13px;color:#d9c5cf}
+    .page{padding:58px 0;min-height:55vh}.page h1{font-size:44px}.page h2{font: bold 25px Georgia,serif;color:var(--plum);margin-top:28px}.page p,.page li{color:#625761}.notice{background:#fff1f5;border:1px solid var(--line);padding:16px;border-radius:12px}
+    @media(max-width:800px){.hero-grid,.about{grid-template-columns:1fr}.hero-art{min-height:190px}.cards{grid-template-columns:repeat(2,1fr)}.guides{grid-template-columns:1fr}nav{gap:10px}.nav{padding:12px 0;align-items:flex-start;flex-direction:column}}
+    @media(max-width:460px){.cards{grid-template-columns:1fr}.hero{padding:50px 0}.section-head h2{font-size:30px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#home">MISS<span>ROSE</span> 🌹</a>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#categories">Categories</a><a href="#guides">Shopping Guides</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+<main>
+  <div id="home" class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">A thoughtful way to shop</div><h1>Find Your Favorites.<br>Shop with Confidence.</h1>
+      <p>Welcome to MISSROSE — a friendly place for practical shopping ideas, helpful product research, and simple guides for everyday life.</p>
+      <a class="btn" href="#guides">Explore our guides</a></div>
+    <div class="hero-art" aria-label="Decorative rose illustration"><div class="rose-mark">✿</div></div>
+  </div></div>
+
+  <section id="categories"><div class="wrap">
+    <div class="section-head"><h2>Explore by Category</h2><p>Browse ideas and research across the things that make everyday life feel a little easier and brighter.</p></div>
+    <div class="cards">
+      <article class="card"><div class="symbol">🧴</div><h3>Beauty & Skincare</h3><p>Ingredient basics, routine ideas, and questions to consider when comparing beauty products.</p></article>
+      <article class="card"><div class="symbol">👜</div><h3>Fashion & Accessories</h3><p>Practical tips for comparing styles, materials, fit, and useful everyday accessories.</p></article>
+      <article class="card"><div class="symbol">🏡</div><h3>Home & Living</h3><p>Ideas for organizing spaces and choosing useful home and kitchen essentials.</p></article>
+      <article class="card"><div class="symbol">✨</div><h3>Lifestyle & Gadgets</h3><p>Simple guides to everyday tools, personal tech, and convenient accessories.</p></article>
+    </div>
+  </div></section>
+
+  <section id="guides" class="soft"><div class="wrap">
+    <div class="section-head"><h2>Helpful Shopping Guides</h2><p>Start with these educational guides. We focus on useful criteria, not unsupported claims or made-up product tests.</p></div>
+    <div class="guides">
+      <article class="guide"><small>Beauty basics</small><h3>How to Compare Skincare Products</h3><p>Check your skin needs, review the ingredient list, understand product claims, and introduce new products carefully.</p><a href="#beauty-guide">Read the guide ↓</a></article>
+      <article class="guide"><small>Smart shopping</small><h3>What to Check Before Buying a Gadget</h3><p>Compare compatibility, important features, warranty information, return terms, and the needs the product should solve.</p><a href="#gadget-guide">Read the guide ↓</a></article>
+      <article class="guide"><small>Home ideas</small><h3>Choosing Useful Home Essentials</h3><p>Measure your space, check dimensions and materials, and compare cleaning needs before choosing an item.</p><a href="#home-guide">Read the guide ↓</a></article>
+    </div>
+    <div class="guide" id="beauty-guide" style="margin-top:18px"><h3>How to Compare Skincare Products</h3><p>Begin with your own needs and sensitivities. Read the full ingredient list, follow the product directions, and be cautious of promises that sound too good to be true. Consider a patch test when appropriate. If you have a persistent skin concern, ask a qualified healthcare professional.</p></div>
+    <div class="guide" id="gadget-guide" style="margin-top:18px"><h3>What to Check Before Buying a Gadget</h3><p>Make sure the product works with your devices and region. Compare the features you will actually use, dimensions, charging or power requirements, warranty coverage, seller information, and recent customer feedback. Read both positive and critical reviews to understand common trade-offs.</p></div>
+    <div class="guide" id="home-guide" style="margin-top:18px"><h3>Choosing Useful Home Essentials</h3><p>Measure the area where the item will be used. Check dimensions, materials, care instructions, power requirements if applicable, and whether replacement parts or accessories are available. Compare the total cost, not just the initial price.</p></div>
+  </div></section>
+
+  <section id="about"><div class="wrap about">
+    <div class="about-box">A little inspiration<br>for everyday living 🌹</div>
+    <div><h2>About MISSROSE</h2><p>MISSROSE is an independent shopping-guide website created to help readers research everyday products and make informed choices. Our content is designed to explain useful features, comparison points, and questions worth asking before making a purchase.</p><p>We aim to be clear and helpful. Product availability, prices, specifications, and seller terms can change, so readers should always confirm the latest details on the retailer's website before buying.</p></div>
+  </div></section>
+
+  <section id="disclosure" class="soft"><div class="wrap">
+    <div class="section-head"><h2>Affiliate Disclosure</h2><p>Transparency matters to us.</p></div>
+    <div class="disclosure"><strong>As an Amazon Associate I earn from qualifying purchases.</strong><br>
+    Some links on this website may be affiliate links. If readers purchase through qualifying affiliate links, the website owner may earn a commission at no additional cost to the reader. Affiliate relationships do not determine the accuracy of our educational content. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</div>
+    <p style="font-size:13px;color:#716871;margin-top:14px">This disclosure is included as a site template. Do not represent MISSROSE as an Amazon Associate until the account has been approved. Add affiliate links only after receiving the appropriate Associates account and tracking ID.</p>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><h2>Contact MISSROSE</h2><p>Questions, suggestions, or feedback are welcome.</p></div>
+    <div class="notice"><strong>Contact details to be added by the site owner.</strong><br>Before publishing, add a working email address that Rosena Nicolas controls. Do not publish private personal information.</div>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <div class="foot"><div><a class="logo" href="#home" style="color:#fff">MISSROSE 🌹</a><p>Thoughtful guides for confident shopping.</p></div>
+  <div><a href="#about">About</a><a href="#contact">Contact</a><a href="#disclosure">Affiliate Disclosure</a><a href="privacy.html">Privacy Policy</a></div></div>
+  <p>© <span id="year"></span> MISSROSE. All rights reserved. Product details and availability may change; always confirm information with the retailer.</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
